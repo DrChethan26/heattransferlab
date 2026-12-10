@@ -5,3 +5,7 @@ Calibration: one physical 25 W run, T1–T9 = 67.5, 64.5, 61.1, 56.6, 52.8, 50.2
 
 ## GitHub Pages
 Create a new public repository heattransferlab in your own account. Upload all files in this directory (including .nojekyll), commit to main, then Settings > Pages > Deploy from a branch > main / (root) > Save. Check the Pages URL after deployment. Do not upload raw student worksheets.
+
+
+## Version 1.2
+Enhanced schematic 3D apparatus, animated heat direction and water flow, and engineering formulas with SI units and worked example. Original calibration and safety logic preserved. Replace index.html and sw.js together when updating GitHub Pages.
